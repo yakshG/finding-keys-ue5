@@ -4,7 +4,7 @@ A 2-player online co-op puzzle game built in Unreal Engine 5.5, built to explore
 Playable over LAN and Steam.
 
 ## Features
-- Pressure plate puzzles: plates must stay active - releasing one closes the linked door. Triggered by players or moveable boxes.
+- Pressure plate puzzles: plates must stay active - releasing one closes the linked door. Triggered by players or movable boxes.
 - Key collection & door logic: a 4-key main door, plus a secondary door requiring 3 plates to be active.
 - Custom `GameInstanceSubsystem` in C++ handling session creation, discovery, joining and destruction for both LAN and Steam, with automatic LAN/Steam detection on startup.
 - Single level built with [Stylized Egypt](https://www.fab.com/listings/c935ca3e-dbb1-4b7d-a080-65de129c60bd) assets from Fab.
